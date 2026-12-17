@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Decoril · Escolinha de futebol na Ceilândia Sul</title>
+<meta name="description" content="Decoril: projeto social de futebol na Ceilândia Sul para meninos e meninas de 6 a 15 anos. Campeões da Série Prata da BSB Cup 2026. Matrículas abertas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="Decoril · Vem pra alcateia">
+<meta property="og:description" content="Formação de atletas com disciplina e paixão. Ceilândia Sul, de 6 a 15 anos.">
+<meta property="og:image" content="img/campeoes-bsb.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 140'%3E%3Cpath d='M60 4 112 18 110 70C108 104 86 124 60 136 34 124 12 104 10 70L8 18Z' fill='%230a0a0b' stroke='%23FFD000' stroke-width='8'/%3E%3Cpath d='M60 96 48 84 44 72 38 62 35 44 33 28 46 38 54 35 60 36 66 35 74 38 87 28 85 44 82 62 76 72 72 84Z' fill='%23FFD000'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Barlow:wght@400;500;600;700&family=Big+Shoulders+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css?v=1">
+</head>
+<body>
+
+<!-- ===== Símbolos: lobo geométrico e escudo ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gOuro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE45C"/><stop offset=".5" stop-color="#FFD000"/><stop offset="1" stop-color="#E8A800"/>
+    </linearGradient>
+  </defs>
+  <symbol id="lobo" viewBox="0 0 100 100">
+    <path d="M50 94 37 80 31 64 23 52 19 31 15 8 33 21 43 17 50 19 57 17 67 21 85 8 81 31 77 52 69 64 63 80Z" fill="currentColor"/>
+    <path d="M19 13 31 23 25 35Z M81 13 69 23 75 35Z" fill="#0a0a0b" opacity=".55"/>
+    <path d="M50 19 43 17 33 21 38 34 50 40Z M50 19 57 17 67 21 62 34 50 40Z" fill="#000" opacity=".12"/>
+    <path d="M31 64 23 52 34 52 40 60Z M69 64 77 52 66 52 60 60Z" fill="#000" opacity=".18"/>
+    <path d="M50 50 40 57 43 75 50 82 57 75 60 57Z" fill="#fff" opacity=".22"/>
+    <path d="M32 43 45 47 36 51Z M68 43 55 47 64 51Z" fill="#0a0a0b"/>
+    <path d="M34 44.5 41 46.6 36.5 48.6Z M66 44.5 59 46.6 63.5 48.6Z" fill="#FFD000"/>
+    <path d="M45 73 55 73 50 79Z" fill="#0a0a0b"/>
+  </symbol>
+  <symbol id="escudo" viewBox="0 0 120 140">
+    <path d="M60 4 112 18 110 70C108 104 86 124 60 136 34 124 12 104 10 70L8 18Z" fill="#0a0a0b"/>
+    <path d="M60 4 112 18 110 70C108 104 86 124 60 136 34 124 12 104 10 70L8 18Z" fill="none" stroke="url(#gOuro)" stroke-width="5"/>
+    <path d="M60 12 104 24 102.5 69C101 98 82 116 60 127 38 116 19 98 17.5 69L16 24Z" fill="none" stroke="#FFD000" stroke-opacity=".35" stroke-width="1.2"/>
+    <path d="M60 15 62.4 20 67.8 20.6 63.8 24.2 64.9 29.5 60 26.8 55.1 29.5 56.2 24.2 52.2 20.6 57.6 20Z" fill="#FFD000"/>
+    <text x="60" y="50" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="900" font-size="23" letter-spacing="1" fill="url(#gOuro)">DECORIL</text>
+    <use href="#lobo" x="33" y="54" width="54" height="54" color="#F3F1EA"/>
+    <text x="60" y="120" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="800" font-size="10" letter-spacing="2" fill="#FFD000">2024</text>
+  </symbol>
+</svg>
+
+<!-- ===== Abertura: os refletores acendem ===== -->
+<div class="abertura" id="abertura" aria-hidden="true">
+  <div class="abertura__luzes"><i></i><i></i><i></i><i></i></div>
+  <svg class="abertura__escudo"><use href="#escudo"/></svg>
+  <p class="abertura__txt">Refletores acesos</p>
+</div>
+
+<!-- ===== Topo ===== -->
+<header class="topo" id="topo">
+  <a class="topo__marca" href="#inicio" aria-label="Decoril, início">
+    <svg class="topo__escudo"><use href="#escudo"/></svg>
+    <span>Decoril</span>
+  </a>
+  <nav class="topo__nav" aria-label="Seções">
+    <a href="#figurinha">Figurinha</a>
+    <a href="#turmas">Turmas</a>
+    <a href="#treino">O treino</a>
+    <a href="#trajetoria">Conquistas</a>
+    <a href="#ajude">Ajude</a>
+  </nav>
+  <button class="btn btn--ouro btn--peq js-experimental" type="button">Treino experimental</button>
+</header>
+
+<main id="inicio">
+
+<!-- ===== HERO: estádio de bairro à noite ===== -->
+<section class="hero" aria-labelledby="hero-titulo">
+  <div class="hero__ceu"></div>
+  <div class="hero__torres" aria-hidden="true">
+    <div class="torre torre--1"><span class="torre__feixe"></span></div>
+    <div class="torre torre--2"><span class="torre__feixe"></span></div>
+    <div class="torre torre--3"><span class="torre__feixe"></span></div>
+    <div class="torre torre--4"><span class="torre__feixe"></span></div>
+  </div>
+  <div class="hero__campo" aria-hidden="true"><div class="campo3d"><i class="campo3d__linhas"></i></div></div>
+  <div class="hero__poeira" aria-hidden="true"></div>
+
+  <div class="hero__conteudo">
+    <p class="hero__selo"><span class="pulso"></span> Matrículas abertas · 6 a 15 anos</p>
+    <h1 class="hero__titulo" id="hero-titulo">
+      <span class="hero__linha">Vem pra</span>
+      <span class="hero__linha hero__linha--ouro">alcateia.</span>
+    </h1>
+    <p class="hero__sub">Escolinha de futebol e projeto social da <strong>Ceilândia Sul</strong>. Formação de atletas com disciplina e paixão, para meninos e meninas.</p>
+    <div class="hero__acoes">
+      <button class="btn btn--ouro js-experimental" type="button">Agendar treino experimental</button>
+      <a class="btn btn--linha" href="#figurinha">Montar a figurinha do craque</a>
+    </div>
+    <div class="hero__chip" id="chipHoje" aria-live="polite"></div>
+  </div>
+
+  <a class="hero__trofeu" href="#trajetoria" aria-label="Ver a conquista da BSB Cup">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 8h24v6h10v6c0 8-6 13-12 14-2 5-5 8-8 9v7h8v6H22v-6h8v-7c-3-1-6-4-8-9-6-1-12-6-12-14v-6h10Zm-4 12c0 3 2 6 5 7-1-2-1-5-1-7Zm32 0h-4c0 2 0 5-1 7 3-1 5-4 5-7Z" fill="url(#gOuro)"/></svg>
+    <span><b>Campeões</b> Série Prata<br>BSB Cup 2026</span>
+  </a>
+</section>
+
+<!-- ===== Faixa de gritos ===== -->
+<div class="faixa" aria-hidden="true"><div class="faixa__trilho" id="faixa"></div></div>
+
+<!-- ===== A alcateia: manifesto + placar ===== -->
+<section class="alcateia secao" id="alcateia" aria-labelledby="alcateia-titulo">
+  <div class="envelope">
+    <p class="rotulo">Quem somos</p>
+    <h2 class="sr-only" id="alcateia-titulo">Quem somos</h2>
+    <p class="manifesto" id="manifesto">Na Decoril a bola é o começo. O que a gente forma de verdade é gente: disciplina no treino, respeito no jogo, fé e família na beira do campo. Um projeto social da Ceilândia Sul, de portas abertas para quem tem de 6 a 15 anos e vontade de jogar.</p>
+
+    <div class="placar" aria-label="A Decoril em números">
+      <div class="placar__topo"><span>DECORIL</span><span class="placar__relogio" id="placarRelogio">00:00</span><span>ALCATEIA</span></div>
+      <div class="placar__grade">
+        <div class="placar__item"><b data-conta="2024" data-sem-ponto>0</b><span>ano do escudo</span></div>
+        <div class="placar__item"><b><i data-conta="6">0</i>–<i data-conta="15">0</i></b><span>anos de idade</span></div>
+        <div class="placar__item"><b data-conta="2428">0</b><span>na torcida do Instagram</span></div>
+        <div class="placar__item"><b data-conta="1">0</b><span>taça na BSB Cup</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Figurinha do craque ===== -->
+<section class="figurinha secao" id="figurinha" aria-labelledby="fig-titulo">
+  <div class="envelope figurinha__grade">
+    <div class="figurinha__form">
+      <p class="rotulo">Para os pais</p>
+      <h2 class="titulo" id="fig-titulo">Monte a figurinha <span class="ouro">do seu craque.</span></h2>
+      <p class="texto">Diga o nome e o ano de nascimento: a gente mostra a turma certa, monta a figurinha oficial da alcateia e deixa a mensagem do treino experimental pronta.</p>
+
+      <form class="ficha" id="ficha" autocomplete="off">
+        <label class="campo">
+          <span>Nome ou apelido</span>
+          <input id="fNome" name="nome" type="text" maxlength="16" placeholder="Ex.: Pedrinho" required>
+        </label>
+        <div class="ficha__dupla">
+          <label class="campo">
+            <span>Ano de nascimento</span>
+            <select id="fAno" name="ano"></select>
+          </label>
+          <label class="campo">
+            <span>Número da camisa</span>
+            <input id="fNum" name="num" type="number" min="1" max="99" value="10" inputmode="numeric">
+          </label>
+        </div>
+        <fieldset class="campo campo--pos">
+          <legend>Posição favorita</legend>
+          <div class="pos" id="fPos" role="radiogroup"></div>
+        </fieldset>
+        <label class="campo campo--foto">
+          <input id="fFoto" type="file" accept="image/*">
+          <span class="campo--foto__btn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l1.5 2H20a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3.5Zm3 4.5A4.5 4.5 0 1 0 16.5 13 4.5 4.5 0 0 0 12 8.5Zm0 2A2.5 2.5 0 1 1 9.5 13 2.5 2.5 0 0 1 12 10.5Z" fill="currentColor"/></svg>
+            Pôr foto (opcional)
+          </span>
+          <small>A foto fica só no seu celular. Não vai para lugar nenhum.</small>
+        </label>
+      </form>
+
+      <div class="categoria" id="categoria" aria-live="polite"></div>
+    </div>
+
+    <div class="figurinha__palco">
+      <div class="carta" id="carta" tabindex="0" aria-label="Prévia da figurinha">
+        <div class="carta__brilho"></div>
+        <div class="carta__topo">
+          <div class="carta__num"><b id="cNum">10</b><span id="cPos">MEI</span></div>
+          <svg class="carta__escudo"><use href="#escudo"/></svg>
+        </div>
+        <div class="carta__foto" id="cFoto">
+          <svg class="carta__lobo"><use href="#lobo"/></svg>
+        </div>
+        <div class="carta__nome" id="cNome">SEU CRAQUE</div>
+        <div class="carta__atrib">
+          <div><b>99</b><span>GAR</span></div>
+          <div><b>99</b><span>DIS</span></div>
+          <div><b>99</b><span>PAI</span></div>
+          <div><b>99</b><span>FAM</span></div>
+        </div>
+        <div class="carta__rodape"><span id="cCat">SUB-11</span><span>ALCATEIA <i id="cTemp">2027</i></span></div>
+      </div>
+      <p class="carta__legenda">GAR garra · DIS disciplina · PAI paixão · FAM família</p>
+      <div class="figurinha__acoes">
+        <button class="btn btn--ouro" type="button" id="btnBaixar">Baixar figurinha</button>
+        <button class="btn btn--linha" type="button" id="btnFichaMsg">Mandar e agendar treino</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Turmas ===== -->
+<section class="turmas secao" id="turmas" aria-labelledby="turmas-titulo">
+  <div class="envelope">
+    <p class="rotulo">Categorias e horários</p>
+    <h2 class="titulo" id="turmas-titulo">Cada idade, <span class="ouro">uma matilha.</span></h2>
+    <div class="cats" id="cats"></div>
+    <div class="semana" id="semana" aria-label="Semana de treinos"></div>
+    <p class="aviso" id="avisoHorarios" hidden>Horários de referência. Confirme a turma do seu filho pelo Direct ou WhatsApp antes do primeiro treino.</p>
+  </div>
+</section>
+
+<!-- ===== Prancheta: como é um treino ===== -->
+<section class="treino" id="treino" aria-labelledby="treino-titulo">
+  <div class="treino__fixo">
+    <div class="envelope treino__grade">
+      <div class="treino__texto">
+        <p class="rotulo">Um treino na Decoril</p>
+        <h2 class="titulo" id="treino-titulo">A prancheta <span class="ouro">do professor.</span></h2>
+        <ol class="passos" id="passos">
+          <li class="passo ativo"><b>01</b><div><h3>Chegada e aquecimento</h3><p>Todo mundo em roda, alongando e trotando junto. Ninguém começa sozinho.</p></div></li>
+          <li class="passo"><b>02</b><div><h3>Fundamentos</h3><p>Passe, domínio, condução e finalização. Repetição com propósito, no nível de cada um.</p></div></li>
+          <li class="passo"><b>03</b><div><h3>Jogo reduzido</h3><p>Coletivo em campo menor: mais toques na bola, mais decisão, mais diversão.</p></div></li>
+          <li class="passo"><b>04</b><div><h3>Roda de conversa</h3><p>No fim, sentados no gramado: o que aprendemos, o que melhorar e como foi na escola.</p></div></li>
+        </ol>
+      </div>
+      <div class="prancheta" aria-hidden="true">
+        <div class="prancheta__clipe"></div>
+        <svg class="prancheta__campo" id="pranchetaSvg" viewBox="0 0 400 560">
+          <rect x="10" y="10" width="380" height="540" rx="6" class="giz-linha"/>
+          <line x1="10" y1="280" x2="390" y2="280" class="giz-linha"/>
+          <circle cx="200" cy="280" r="52" class="giz-linha"/>
+          <circle cx="200" cy="280" r="3" class="giz-ponto"/>
+          <rect x="110" y="10" width="180" height="78" class="giz-linha"/>
+          <rect x="160" y="10" width="80" height="28" class="giz-linha"/>
+          <path d="M150 88a50 50 0 0 0 100 0" class="giz-linha"/>
+          <rect x="110" y="472" width="180" height="78" class="giz-linha"/>
+          <rect x="160" y="522" width="80" height="28" class="giz-linha"/>
+          <path d="M150 472a50 50 0 0 1 100 0" class="giz-linha"/>
+          <g id="setas"></g>
+          <g id="jogadores"></g>
+        </svg>
+        <div class="prancheta__etapa" id="etapaRotulo">01 · Aquecimento</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Trajetória ===== -->
+<section class="trajetoria secao" id="trajetoria" aria-labelledby="traj-titulo">
+  <div class="envelope">
+    <p class="rotulo">Conquistas</p>
+    <h2 class="titulo titulo--gigante" id="traj-titulo">Da Ceilândia Sul<br><span class="ouro">pro Mané Garrincha.</span></h2>
+    <ol class="linha-tempo" id="linhaTempo"></ol>
+  </div>
+</section>
+
+<!-- ===== O lobo ===== -->
+<section class="lobo-sec" id="mascote" aria-labelledby="lobo-titulo">
+  <div class="lobo-sec__arte"><img src="img/lobo.jpg" alt="O lobo, mascote da Decoril, com o uniforme preto e amarelo" loading="lazy"></div>
+  <div class="envelope lobo-sec__texto">
+    <p class="rotulo">O mascote</p>
+    <h2 class="titulo titulo--gigante" id="lobo-titulo">Lobo não anda sozinho.<br><span class="ouro">Anda em alcateia.</span></h2>
+    <p class="texto">Por isso o lobo veste a nossa camisa. Na Decoril o mais velho puxa o mais novo, o pai vira torcida e a vitória é de todo mundo. <em>Juntos somos mais fortes.</em></p>
+  </div>
+</section>
+
+<!-- ===== Álbum ===== -->
+<section class="album secao" id="album" aria-labelledby="album-titulo">
+  <div class="envelope">
+    <p class="rotulo">Álbum da alcateia</p>
+    <h2 class="titulo" id="album-titulo">Mais que futebol, <span class="ouro">uma família.</span></h2>
+    <div class="album__grade" id="albumGrade"></div>
+    <a class="btn btn--linha album__mais" id="albumInsta" target="_blank" rel="noopener">Ver mais no Instagram</a>
+  </div>
+</section>
+
+<!-- ===== Para os pais ===== -->
+<section class="pais secao" id="pais" aria-labelledby="pais-titulo">
+  <div class="envelope pais__grade">
+    <div>
+      <p class="rotulo">Primeiro treino</p>
+      <h2 class="titulo" id="pais-titulo">O que vai <span class="ouro">na mochila.</span></h2>
+      <ul class="mochila" id="mochila"></ul>
+      <p class="mochila__ok" id="mochilaOk" hidden>Mochila pronta. Só falta o craque. ⚽</p>
+    </div>
+    <div>
+      <p class="rotulo">Dúvidas dos pais</p>
+      <div class="faq" id="faq"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Ajude o projeto ===== -->
+<section class="ajude secao" id="ajude" aria-labelledby="ajude-titulo">
+  <div class="envelope ajude__grade">
+    <div class="ajude__texto">
+      <p class="rotulo">Projeto social</p>
+      <h2 class="titulo titulo--gigante" id="ajude-titulo">Bota a alcateia <span class="ouro">em campo.</span></h2>
+      <p class="texto">A Decoril vive da garra dos meninos e da ajuda de quem acredita. Cada Pix vira inscrição, meião, lanche e van para os jogos.</p>
+      <div class="apoio" id="apoio"></div>
+    </div>
+    <div class="pix" id="pix">
+      <p class="pix__rot">Escolha quanto ajudar</p>
+      <div class="pix__valores" id="pixValores" role="radiogroup"></div>
+      <p class="pix__vira" id="pixVira"></p>
+      <div class="pix__chave">
+        <span>Chave Pix (<b id="pixTipo">CPF</b>)</span>
+        <strong id="pixChave"></strong>
+      </div>
+      <div class="pix__acoes">
+        <button class="btn btn--ouro" type="button" id="btnPixCopia">Copiar Pix copia e cola</button>
+        <button class="btn btn--linha" type="button" id="btnPixChave">Copiar só a chave</button>
+      </div>
+      <button class="pix__empresa" type="button" id="btnEmpresa">Tem empresa? Estampe a camisa da alcateia →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Onde ===== -->
+<section class="onde secao" id="onde" aria-labelledby="onde-titulo">
+  <div class="envelope onde__grade">
+    <div>
+      <p class="rotulo">Onde treinamos</p>
+      <h2 class="titulo" id="onde-titulo">Ceilândia Sul, <span class="ouro">refletor aceso.</span></h2>
+      <p class="onde__end"><b id="localNome"></b><span id="localRef"></span><small id="localPlus"></small></p>
+      <div class="onde__botoes">
+        <a class="btn btn--ouro btn--peq" id="lnkMaps" target="_blank" rel="noopener">Google Maps</a>
+        <a class="btn btn--linha btn--peq" id="lnkWaze" target="_blank" rel="noopener">Waze</a>
+        <a class="btn btn--linha btn--peq" id="lnkUber" target="_blank" rel="noopener">Uber</a>
+      </div>
+    </div>
+    <div class="onde__mapa" id="mapa"><button class="onde__carregar" type="button" id="btnMapa">Mostrar o mapa</button></div>
+  </div>
+</section>
+
+<!-- ===== Final ===== -->
+<section class="final" aria-labelledby="final-titulo">
+  <svg class="final__escudo" aria-hidden="true"><use href="#escudo"/></svg>
+  <h2 class="final__grito" id="final-titulo">Pra cima,<br><span>Decoril!</span></h2>
+  <div class="final__acoes">
+    <button class="btn btn--ouro js-experimental" type="button">Agendar treino experimental</button>
+    <a class="btn btn--linha" id="lnkInsta" target="_blank" rel="noopener">@decoriliacs</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="envelope rodape__grade">
+    <div class="rodape__marca"><svg><use href="#escudo"/></svg><div><b>Decoril IACS</b><span>Escolinha de futebol e projeto social · Ceilândia Sul, DF · desde 2024</span></div></div>
+    <p class="rodape__nota">Fotos e conquistas do Instagram @decoriliacs.</p>
+  </div>
+</footer>
+
+<!-- Barra fixa no celular -->
+<div class="barra-cel" id="barraCel">
+  <button class="btn btn--ouro js-experimental" type="button">Treino experimental</button>
+  <a class="barra-cel__insta" id="barraInsta" target="_blank" rel="noopener" aria-label="Instagram da Decoril"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5Zm0 8.2A3.2 3.2 0 1 1 15.2 12 3.2 3.2 0 0 1 12 15.2ZM17.3 5.5a1.2 1.2 0 1 0 1.2 1.2 1.2 1.2 0 0 0-1.2-1.2ZM21 7.5c-.1-1.6-.4-3-1.6-4.2S16.6 1.8 15 1.7C13.4 1.6 10.6 1.6 9 1.7c-1.6.1-3 .4-4.2 1.6S3.2 6 3.1 7.6C3 9.2 3 13.8 3.1 15.4c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.3 0-7.9Zm-2.1 9.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.1.4s-3.9.1-5.1-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.1s-.1-3.9.4-5.1a3.3 3.3 0 0 1 1.8-1.8C8.1 4.8 11.1 4.9 12 4.9s3.9-.1 5.1.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.1s.1 3.8-.4 5.1Z" fill="currentColor"/></svg></a>
+</div>
+
+<!-- Folha do treino experimental -->
+<div class="folha" id="folha" role="dialog" aria-modal="true" aria-labelledby="folha-titulo" hidden>
+  <div class="folha__fundo" data-fechar></div>
+  <div class="folha__caixa">
+    <button class="folha__x" type="button" data-fechar aria-label="Fechar">×</button>
+    <p class="rotulo">Treino experimental</p>
+    <h3 class="titulo titulo--med" id="folha-titulo">Bora conhecer <span class="ouro">a alcateia?</span></h3>
+    <form class="ficha" id="folhaForm">
+      <label class="campo"><span>Nome do responsável</span><input id="eResp" type="text" maxlength="40" placeholder="Seu nome"></label>
+      <div class="ficha__dupla">
+        <label class="campo"><span>Nome do atleta</span><input id="eNome" type="text" maxlength="24" placeholder="Nome da criança"></label>
+        <label class="campo"><span>Ano de nascimento</span><select id="eAno"></select></label>
+      </div>
+      <p class="folha__turma" id="eTurma"></p>
+      <label class="campo"><span>Mensagem que vai</span><textarea id="eMsg" rows="5"></textarea></label>
+      <button class="btn btn--ouro btn--cheio" type="submit" id="eEnviar">Enviar</button>
+      <p class="folha__dica" id="eDica"></p>
+    </form>
+  </div>
+</div>
+
+<!-- Visualizador de fotos -->
+<div class="lupa" id="lupa" hidden><button class="lupa__x" type="button" aria-label="Fechar">×</button><figure><img alt=""><figcaption></figcaption></figure></div>
+
+<div class="aviso-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/dados.js?v=1"></script>
+<script src="js/app.js?v=1"></script>
+</body>
+</html>
